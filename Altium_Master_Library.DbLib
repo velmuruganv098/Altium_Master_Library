@@ -1,0 +1,682 @@
+[OutputDatabaseLinkFile]
+Version=1.1
+[DatabaseLinks]
+ConnectionString=Provider=Microsoft.ACE.OLEDB.12.0;Data Source=J:\My Drive\Altium\Altium_Master_Library\Altium_Master_Library.xlsx;Extended Properties="Excel 8.0;HDR=Yes;IMEX=1";Persist Security Info=False
+AddMode=3
+RemoveMode=1
+UpdateMode=2
+ViewMode=0
+LeftQuote=[
+RightQuote=]
+QuoteTableNames=1
+UseTableSchemaName=0
+DefaultColumnType=VARCHAR(255)
+LibraryDatabaseType=
+LibraryDatabasePath=
+DatabasePathRelative=0
+TopPanelCollapsed=0
+LibrarySearchPath=
+OrcadMultiValueDelimiter=,
+SearchSubDirectories=0
+SchemaName=
+LastFocusedTable=Transistor$
+[Table1]
+SchemaName=
+TableName=Antenna$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=131|Library Path0=229|Footprint Ref0=202|Footprint Path0=244|Description0=412|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=1631|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=127|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Application0=250|ConnectorType0=156|Impedance0=125|BandType0=115|FrequencyRange0=166|Status0=87
+[Table2]
+SchemaName=
+TableName=Bead$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=120|Library Path0=170|Footprint Ref0=139|Footprint Path0=192|Description0=311|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=859|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|CurrentRating0=147|Tolerance0=114|DCResistance0=142|Impedance0=125|TestFrequency0=149|Status0=87
+[Table3]
+SchemaName=
+TableName=Buzzer$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=190|Library Path0=183|Footprint Ref0=190|Footprint Path0=198|Description0=325|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=529|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|VoltageRating0=148|CurrentRating0=147|SoundPressureLevel0=191|Status0=87
+[Table4]
+SchemaName=
+TableName=Capacitor$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=152|Library Path0=205|Footprint Ref0=915|Footprint Path0=220|Description0=377|ManufacturerPartNumber0=237|ID0=57|Designator0=123|Manufacturer0=224|ComponentLink1URL0=1335|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=106|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Value0=83|VoltageRating0=148|Tolerance0=114|Life0=71|CapType0=106|Dielectric0=110|Termination0=132|Status0=87
+[Table5]
+SchemaName=
+TableName=Choke$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=120|Library Path0=180|Footprint Ref0=210|Footprint Path0=195|Description0=390|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=1076|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Application0=171|Inductance0=125|ChokeType0=130|Status0=87
+[Table6]
+SchemaName=
+TableName=Conn_J$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=212|Library Path0=297|Footprint Ref0=212|Footprint Path0=312|Description0=484|ID0=57|Designator0=123|Manufacturer0=165|ManufacturerPartNumber0=237|ComponentLink1URL0=2208|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=109|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|VoltageRating0=148|CurrentRating0=147|Colour0=91|Pitch0=80|NoOfPins0=112|NoOfRows0=120|MatingPart10=183|Orientation0=127|Crimp10=148|MatingCycle0=134|ContactResistance0=179|Crimp20=109|Crimp30=161|Status0=87
+[Table7]
+SchemaName=
+TableName=Conn_JM$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=211|Library Path0=297|Footprint Ref0=139|Footprint Path0=150|Description0=467|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=1482|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Colour0=91|Pitch0=78|NoOfPins0=112|NoOfRows0=120|MatingPart10=134|Orientation0=127|Crimp10=148|MatingCycle0=134|MatingPart20=134|Status0=87
+[Table8]
+SchemaName=
+TableName=Conn_J_BTB$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=120|Library Path0=212|Footprint Ref0=139|Footprint Path0=227|Description0=410|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=628|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Colour0=91|Pitch0=78|NoOfPins0=112|NoOfRows0=120|ConnectorType0=156|MatingPart10=134|Orientation0=127|MaxCurrent0=130|MatedHeight0=140|MaxVoltage0=131|Status0=87
+[Table9]
+SchemaName=
+TableName=Conn_J_SCON$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=205|Library Path0=277|Footprint Ref0=205|Footprint Path0=292|Description0=392|ID0=57|Designator0=123|Manufacturer0=237|ManufacturerPartNumber0=237|ComponentLink1URL0=1043|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Application0=149|Pitch0=78|NoOfPins0=112|NoOfRows0=120|ConnectorType0=156|Dimension0=121|Status0=87
+[Table10]
+SchemaName=
+TableName=Crimp$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=172|Library Path0=212|Footprint Ref0=139|Footprint Path0=150|Description0=295|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=1436|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Pitch0=78|MaxCurrent0=130|AWGRange0=127|Housing10=118|Housing20=112|Housing30=132|Status0=87
+[Table11]
+SchemaName=
+TableName=Crystal$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=120|Library Path0=190|Footprint Ref0=319|Footprint Path0=205|Description0=282|ID0=57|Designator0=123|Manufacturer0=166|ManufacturerPartNumber0=303|ComponentLink1URL0=945|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Tolerance0=114|Dimension0=121|Frequency0=118|FrequencyStability0=178|FrequencyTolerance0=192|LoadCapacitance0=170|LoadingCapacitance0=194|TemperatureStability0=198|Status0=87
+[Table12]
+SchemaName=
+TableName=Diode_ESD$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=206|Library Path0=177|Footprint Ref0=206|Footprint Path0=192|Description0=283|ID0=57|Designator0=123|Manufacturer0=183|ManufacturerPartNumber0=237|ComponentLink1URL0=1042|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Bidirectional0=134|VoltageRating0=148|Type0=76|PowerRating0=136|DiodeType0=121|BreakdownVoltage0=183|ClampingVoltage0=172|PeakPulseCurrent0=174|PeakPulsePower0=163|StandOffVoltage0=166|GTBaseCode0=148|Status0=87
+[Table13]
+SchemaName=
+TableName=Diode_GEN$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=120|Library Path0=144|Footprint Ref0=152|Footprint Path0=256|Description0=272|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=496|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|VoltageRating0=148|Type0=76|PowerRating0=136|Status0=87
+[Table14]
+SchemaName=
+TableName=Diode_LED$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=210|Library Path0=177|Footprint Ref0=207|Footprint Path0=192|Description0=312|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=1229|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Bidirectional0=134|Type0=76|DiodeType0=121|Colour0=107|ForwardVoltage0=160|ForwardCurrent0=159|BlueForwardVoltage0=193|ConnType0=117|GreenForwardVoltage0=206|RedForwardVoltage0=189|Status0=87
+[Table15]
+SchemaName=
+TableName=Diode_RECT$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=120|Library Path0=177|Footprint Ref0=160|Footprint Path0=192|Description0=249|ID0=57|Designator0=123|Manufacturer0=171|ManufacturerPartNumber0=237|ComponentLink1URL0=996|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|VoltageRating0=148|CurrentRating0=147|DiodeType0=121|ForwardVoltage0=160|Status0=87
+[Table16]
+SchemaName=
+TableName=Diode_SCH$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=120|Library Path0=177|Footprint Ref0=209|Footprint Path0=212|Description0=245|ID0=57|Designator0=123|Manufacturer0=180|ManufacturerPartNumber0=237|ComponentLink1URL0=1079|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=110|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Bidirectional0=134|VoltageRating0=148|CurrentRating0=147|Type0=76|DiodeType0=121|ForwardVoltage0=160|Status0=87
+[Table17]
+SchemaName=
+TableName=Diode_TVS$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=174|Library Path0=177|Footprint Ref0=226|Footprint Path0=192|Description0=294|ID0=57|Designator0=123|Manufacturer0=183|ManufacturerPartNumber0=237|ComponentLink1URL0=984|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Bidirectional0=134|VoltageRating0=148|Type0=76|PowerRating0=136|DiodeType0=121|BreakdownVoltage0=183|ClampingVoltage0=172|PeakPulseCurrent0=174|PeakPulsePower0=163|StandOffVoltage0=166|MaxInstantForwardVoltage0=245|Status0=87
+[Table18]
+SchemaName=
+TableName=Diode_ZEN$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=209|Library Path0=177|Footprint Ref0=202|Footprint Path0=192|Description0=299|ID0=57|Designator0=123|Manufacturer0=166|ManufacturerPartNumber0=237|ComponentLink1URL0=754|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Bidirectional0=134|VoltageRating0=148|Type0=76|PowerRating0=136|DiodeType0=121|Tolerance0=114|ZenerVoltage0=143|Status0=87
+[Table19]
+SchemaName=
+TableName=Display$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=120|Library Path0=186|Footprint Ref0=139|Footprint Path0=150|Description0=310|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=453|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|RGB0=72|CommunicationType0=198|IOVoltage0=117|Dimensions0=128|DisplayType0=130|InputCurrent0=139|InputVoltage0=140|SizeInPixels0=167|Status0=87
+[Table20]
+SchemaName=
+TableName=Fuse$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=120|Library Path0=166|Footprint Ref0=159|Footprint Path0=181|Description0=278|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=1208|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|VoltageRating0=148|CurrentRating0=147|Feature0=97|Cold Resistance0=159|Fuse Type0=263|FuseType0=110|Halogen Free0=141|HoldCurrent0=134|MaxResistance0=151|Melting I2t0=123|PowerDissipation0=170|Resettable0=119|TripCurrent0=127|Status0=87
+[Table21]
+SchemaName=
+TableName=IC$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=255|Library Path0=270|Footprint Ref0=255|Footprint Path0=285|Description0=370|ID0=57|Designator0=123|Manufacturer0=200|ManufacturerPartNumber0=237|ComponentLink1URL0=2339|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=137|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Category0=109|ICType0=92|Value0=118|MaxInputVoltage0=172|Status0=87
+[Table22]
+SchemaName=
+TableName=Index$
+Enabled=False
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Sheet0=83|Old Rows0=111|New Rows Added0=173|Total Rows0=122
+[Table23]
+SchemaName=
+TableName=Inductor$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=120|Library Path0=197|Footprint Ref0=208|Footprint Path0=219|Description0=179|ID0=57|Designator0=123|Manufacturer0=147|ManufacturerPartNumber0=291|ComponentLink1URL0=1141|AEC0=88|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=109|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Value0=83|CurrentRating0=147|Tolerance0=114|Inductance0=125|DCResistance0=142|MaxDCResistance0=174|SaturationCurrent0=177|SelfResonantFrequency0=216|Shielded0=105|Status0=87
+[Table24]
+SchemaName=
+TableName=Misc$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=139|Library Path0=166|Footprint Ref0=139|Footprint Path0=181|Description0=302|ID0=57|Designator0=123|Manufacturer0=165|ManufacturerPartNumber0=237|ComponentLink1URL0=851|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|Colour0=91|ItemType0=111|Status0=87
+[Table25]
+SchemaName=
+TableName=Mosfet$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=157|Library Path0=184|Footprint Ref0=231|Footprint Path0=199|Description0=352|ID0=57|Designator0=123|Manufacturer0=166|ManufacturerPartNumber0=237|ComponentLink1URL0=1374|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=174|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Value0=83|VoltageRating0=148|CurrentRating0=147|BodyDiodeCurrent0=181|ContinuousDrainCurrent0=227|MosType0=108|RDSOn125C0=132|RDSOn25C0=123|VDS0=72|VGS0=72|VGSTh0=91|Status0=87
+[Table26]
+SchemaName=
+TableName=Relay$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=154|Library Path0=179|Footprint Ref0=154|Footprint Path0=199|Description0=230|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=1846|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|VoltageRating0=148|CurrentRating0=147|RatedCoilCurrent0=171|RatedCoilVoltage0=172|VolatgeRating0=148|Status0=87
+[Table27]
+SchemaName=
+TableName=Resistor$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=120|Library Path0=191|Footprint Ref0=139|Footprint Path0=213|Description0=438|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=1345|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Value0=83|VoltageRating0=148|PowerRating0=136|Tolerance0=114|Feature0=139|BValue0=93|BaseResistance0=154|Status0=87
+[Table28]
+SchemaName=
+TableName=Switch$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=229|Library Path0=181|Footprint Ref0=229|Footprint Path0=196|Description0=432|ID0=57|Designator0=123|Manufacturer0=165|ManufacturerPartNumber0=237|ComponentLink1URL0=550|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|VoltageRating0=148|CurrentRating0=147|Life0=73|SwitchType0=184|ActuatorType0=142|NoOfPoles0=121|Status0=87
+[Table29]
+SchemaName=
+TableName=TestPoint$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=175|Library Path0=203|Footprint Ref0=175|Footprint Path0=218|Description0=159|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=200|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Status0=87
+[Table30]
+SchemaName=
+TableName=Transformer_Power$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=165|Library Path0=224|Footprint Ref0=165|Footprint Path0=239|Description0=214|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=655|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|PowerRating0=136|SwitchingFrequency0=191|TurnsRatio0=121|VTProduct0=120|Des0=214|PrimaryVoltageRating0=206|SecondaryCurrentRating0=226|SecondaryVoltageRating0=227|Status0=87
+[Table31]
+SchemaName=
+TableName=Transformer_Signal$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=190|Library Path0=231|Footprint Ref0=190|Footprint Path0=246|Description0=152|ID0=57|Designator0=123|Manufacturer0=143|ManufacturerPartNumber0=237|ComponentLink1URL0=937|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Value0=83|NoOfChannel0=144|Application0=126|Inductance0=125|TurnsRatio0=163|Status0=87
+[Table32]
+SchemaName=
+TableName=Transistor$
+Enabled=True
+UserWhere=0
+UserWhereText=
+BrowserOrder_Sorting=
+BrowserOrder_Grouping=
+BrowserOrder_Visible=Library Ref0=195|Library Path0=206|Footprint Ref0=195|Footprint Path0=228|Description0=257|ID0=57|Designator0=123|Manufacturer0=166|ManufacturerPartNumber0=237|ComponentLink1URL0=580|AEC0=71|DNP0=75|MountType0=127|ComponentLink1Description0=256|Package0=103|MaxOperatingTemperature0=247|MinOperatingTemperature0=244|Value0=83|VoltageRating0=148|CurrentRating0=147|PowerRating0=136|CollectorContinuousCurrent0=254|InputForwardVoltage0=201|PreBiased0=114|TransType0=117|VBE0=70|VCE0=71|Status0=87
+[FieldMap1]
+Options=FieldName=Antenna$.Library Ref|TableNameOnly=Antenna$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap2]
+Options=FieldName=Antenna$.Library Path|TableNameOnly=Antenna$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap3]
+Options=FieldName=Antenna$.Footprint Ref|TableNameOnly=Antenna$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap4]
+Options=FieldName=Antenna$.Footprint Path|TableNameOnly=Antenna$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap5]
+Options=FieldName=Antenna$.Description|TableNameOnly=Antenna$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap6]
+Options=FieldName=Antenna$.ManufacturerPartNumber|TableNameOnly=Antenna$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap7]
+Options=FieldName=Bead$.Library Ref|TableNameOnly=Bead$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap8]
+Options=FieldName=Bead$.Library Path|TableNameOnly=Bead$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap9]
+Options=FieldName=Bead$.Footprint Ref|TableNameOnly=Bead$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap10]
+Options=FieldName=Bead$.Footprint Path|TableNameOnly=Bead$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap11]
+Options=FieldName=Bead$.Description|TableNameOnly=Bead$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap12]
+Options=FieldName=Bead$.ManufacturerPartNumber|TableNameOnly=Bead$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap13]
+Options=FieldName=Buzzer$.Library Ref|TableNameOnly=Buzzer$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap14]
+Options=FieldName=Buzzer$.Library Path|TableNameOnly=Buzzer$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap15]
+Options=FieldName=Buzzer$.Footprint Ref|TableNameOnly=Buzzer$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap16]
+Options=FieldName=Buzzer$.Footprint Path|TableNameOnly=Buzzer$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap17]
+Options=FieldName=Buzzer$.Description|TableNameOnly=Buzzer$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap18]
+Options=FieldName=Buzzer$.ManufacturerPartNumber|TableNameOnly=Buzzer$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap19]
+Options=FieldName=Capacitor$.Library Ref|TableNameOnly=Capacitor$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap20]
+Options=FieldName=Capacitor$.Library Path|TableNameOnly=Capacitor$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap21]
+Options=FieldName=Capacitor$.Footprint Ref|TableNameOnly=Capacitor$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap22]
+Options=FieldName=Capacitor$.Footprint Path|TableNameOnly=Capacitor$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap23]
+Options=FieldName=Capacitor$.Description|TableNameOnly=Capacitor$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap24]
+Options=FieldName=Capacitor$.ManufacturerPartNumber|TableNameOnly=Capacitor$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap25]
+Options=FieldName=Choke$.Library Ref|TableNameOnly=Choke$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap26]
+Options=FieldName=Choke$.Library Path|TableNameOnly=Choke$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap27]
+Options=FieldName=Choke$.Footprint Ref|TableNameOnly=Choke$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap28]
+Options=FieldName=Choke$.Footprint Path|TableNameOnly=Choke$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap29]
+Options=FieldName=Choke$.Description|TableNameOnly=Choke$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap30]
+Options=FieldName=Choke$.ManufacturerPartNumber|TableNameOnly=Choke$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap31]
+Options=FieldName=Conn_J$.Library Ref|TableNameOnly=Conn_J$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap32]
+Options=FieldName=Conn_J$.Library Path|TableNameOnly=Conn_J$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap33]
+Options=FieldName=Conn_J$.Footprint Ref|TableNameOnly=Conn_J$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap34]
+Options=FieldName=Conn_J$.Footprint Path|TableNameOnly=Conn_J$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap35]
+Options=FieldName=Conn_J$.Description|TableNameOnly=Conn_J$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap36]
+Options=FieldName=Conn_J$.ManufacturerPartNumber|TableNameOnly=Conn_J$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap37]
+Options=FieldName=Conn_JM$.Library Ref|TableNameOnly=Conn_JM$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap38]
+Options=FieldName=Conn_JM$.Library Path|TableNameOnly=Conn_JM$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap39]
+Options=FieldName=Conn_JM$.Footprint Ref|TableNameOnly=Conn_JM$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap40]
+Options=FieldName=Conn_JM$.Footprint Path|TableNameOnly=Conn_JM$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap41]
+Options=FieldName=Conn_JM$.Description|TableNameOnly=Conn_JM$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap42]
+Options=FieldName=Conn_JM$.ManufacturerPartNumber|TableNameOnly=Conn_JM$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap43]
+Options=FieldName=Conn_J_BTB$.Library Ref|TableNameOnly=Conn_J_BTB$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap44]
+Options=FieldName=Conn_J_BTB$.Library Path|TableNameOnly=Conn_J_BTB$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap45]
+Options=FieldName=Conn_J_BTB$.Footprint Ref|TableNameOnly=Conn_J_BTB$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap46]
+Options=FieldName=Conn_J_BTB$.Footprint Path|TableNameOnly=Conn_J_BTB$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap47]
+Options=FieldName=Conn_J_BTB$.Description|TableNameOnly=Conn_J_BTB$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap48]
+Options=FieldName=Conn_J_BTB$.ManufacturerPartNumber|TableNameOnly=Conn_J_BTB$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap49]
+Options=FieldName=Conn_J_SCON$.Library Ref|TableNameOnly=Conn_J_SCON$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap50]
+Options=FieldName=Conn_J_SCON$.Library Path|TableNameOnly=Conn_J_SCON$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap51]
+Options=FieldName=Conn_J_SCON$.Footprint Ref|TableNameOnly=Conn_J_SCON$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap52]
+Options=FieldName=Conn_J_SCON$.Footprint Path|TableNameOnly=Conn_J_SCON$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap53]
+Options=FieldName=Conn_J_SCON$.Description|TableNameOnly=Conn_J_SCON$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap54]
+Options=FieldName=Conn_J_SCON$.ManufacturerPartNumber|TableNameOnly=Conn_J_SCON$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap55]
+Options=FieldName=Crimp$.Library Ref|TableNameOnly=Crimp$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap56]
+Options=FieldName=Crimp$.Library Path|TableNameOnly=Crimp$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap57]
+Options=FieldName=Crimp$.Footprint Ref|TableNameOnly=Crimp$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap58]
+Options=FieldName=Crimp$.Footprint Path|TableNameOnly=Crimp$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap59]
+Options=FieldName=Crimp$.Description|TableNameOnly=Crimp$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap60]
+Options=FieldName=Crimp$.ManufacturerPartNumber|TableNameOnly=Crimp$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap61]
+Options=FieldName=Crystal$.Library Ref|TableNameOnly=Crystal$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap62]
+Options=FieldName=Crystal$.Library Path|TableNameOnly=Crystal$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap63]
+Options=FieldName=Crystal$.Footprint Ref|TableNameOnly=Crystal$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap64]
+Options=FieldName=Crystal$.Footprint Path|TableNameOnly=Crystal$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap65]
+Options=FieldName=Crystal$.Description|TableNameOnly=Crystal$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap66]
+Options=FieldName=Crystal$.ManufacturerPartNumber|TableNameOnly=Crystal$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap67]
+Options=FieldName=Diode_ESD$.Library Ref|TableNameOnly=Diode_ESD$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap68]
+Options=FieldName=Diode_ESD$.Library Path|TableNameOnly=Diode_ESD$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap69]
+Options=FieldName=Diode_ESD$.Footprint Ref|TableNameOnly=Diode_ESD$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap70]
+Options=FieldName=Diode_ESD$.Footprint Path|TableNameOnly=Diode_ESD$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap71]
+Options=FieldName=Diode_ESD$.Description|TableNameOnly=Diode_ESD$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap72]
+Options=FieldName=Diode_ESD$.ManufacturerPartNumber|TableNameOnly=Diode_ESD$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap73]
+Options=FieldName=Diode_GEN$.Library Ref|TableNameOnly=Diode_GEN$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap74]
+Options=FieldName=Diode_GEN$.Library Path|TableNameOnly=Diode_GEN$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap75]
+Options=FieldName=Diode_GEN$.Footprint Ref|TableNameOnly=Diode_GEN$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap76]
+Options=FieldName=Diode_GEN$.Footprint Path|TableNameOnly=Diode_GEN$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap77]
+Options=FieldName=Diode_GEN$.Description|TableNameOnly=Diode_GEN$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap78]
+Options=FieldName=Diode_GEN$.ManufacturerPartNumber|TableNameOnly=Diode_GEN$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap79]
+Options=FieldName=Diode_LED$.Library Ref|TableNameOnly=Diode_LED$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap80]
+Options=FieldName=Diode_LED$.Library Path|TableNameOnly=Diode_LED$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap81]
+Options=FieldName=Diode_LED$.Footprint Ref|TableNameOnly=Diode_LED$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap82]
+Options=FieldName=Diode_LED$.Footprint Path|TableNameOnly=Diode_LED$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap83]
+Options=FieldName=Diode_LED$.Description|TableNameOnly=Diode_LED$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap84]
+Options=FieldName=Diode_LED$.ManufacturerPartNumber|TableNameOnly=Diode_LED$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap85]
+Options=FieldName=Diode_RECT$.Library Ref|TableNameOnly=Diode_RECT$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap86]
+Options=FieldName=Diode_RECT$.Library Path|TableNameOnly=Diode_RECT$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap87]
+Options=FieldName=Diode_RECT$.Footprint Ref|TableNameOnly=Diode_RECT$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap88]
+Options=FieldName=Diode_RECT$.Footprint Path|TableNameOnly=Diode_RECT$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap89]
+Options=FieldName=Diode_RECT$.Description|TableNameOnly=Diode_RECT$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap90]
+Options=FieldName=Diode_RECT$.ManufacturerPartNumber|TableNameOnly=Diode_RECT$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap91]
+Options=FieldName=Diode_SCH$.Library Ref|TableNameOnly=Diode_SCH$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap92]
+Options=FieldName=Diode_SCH$.Library Path|TableNameOnly=Diode_SCH$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap93]
+Options=FieldName=Diode_SCH$.Footprint Ref|TableNameOnly=Diode_SCH$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap94]
+Options=FieldName=Diode_SCH$.Footprint Path|TableNameOnly=Diode_SCH$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap95]
+Options=FieldName=Diode_SCH$.Description|TableNameOnly=Diode_SCH$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap96]
+Options=FieldName=Diode_SCH$.ManufacturerPartNumber|TableNameOnly=Diode_SCH$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap97]
+Options=FieldName=Diode_TVS$.Library Ref|TableNameOnly=Diode_TVS$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap98]
+Options=FieldName=Diode_TVS$.Library Path|TableNameOnly=Diode_TVS$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap99]
+Options=FieldName=Diode_TVS$.Footprint Ref|TableNameOnly=Diode_TVS$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap100]
+Options=FieldName=Diode_TVS$.Footprint Path|TableNameOnly=Diode_TVS$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap101]
+Options=FieldName=Diode_TVS$.Description|TableNameOnly=Diode_TVS$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap102]
+Options=FieldName=Diode_TVS$.ManufacturerPartNumber|TableNameOnly=Diode_TVS$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap103]
+Options=FieldName=Diode_ZEN$.Library Ref|TableNameOnly=Diode_ZEN$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap104]
+Options=FieldName=Diode_ZEN$.Library Path|TableNameOnly=Diode_ZEN$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap105]
+Options=FieldName=Diode_ZEN$.Footprint Ref|TableNameOnly=Diode_ZEN$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap106]
+Options=FieldName=Diode_ZEN$.Footprint Path|TableNameOnly=Diode_ZEN$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap107]
+Options=FieldName=Diode_ZEN$.Description|TableNameOnly=Diode_ZEN$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap108]
+Options=FieldName=Diode_ZEN$.ManufacturerPartNumber|TableNameOnly=Diode_ZEN$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap109]
+Options=FieldName=Display$.Library Ref|TableNameOnly=Display$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap110]
+Options=FieldName=Display$.Library Path|TableNameOnly=Display$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap111]
+Options=FieldName=Display$.Footprint Ref|TableNameOnly=Display$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap112]
+Options=FieldName=Display$.Footprint Path|TableNameOnly=Display$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap113]
+Options=FieldName=Display$.Description|TableNameOnly=Display$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap114]
+Options=FieldName=Display$.ManufacturerPartNumber|TableNameOnly=Display$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap115]
+Options=FieldName=Fuse$.Library Ref|TableNameOnly=Fuse$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap116]
+Options=FieldName=Fuse$.Library Path|TableNameOnly=Fuse$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap117]
+Options=FieldName=Fuse$.Footprint Ref|TableNameOnly=Fuse$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap118]
+Options=FieldName=Fuse$.Footprint Path|TableNameOnly=Fuse$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap119]
+Options=FieldName=Fuse$.Description|TableNameOnly=Fuse$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap120]
+Options=FieldName=Fuse$.ManufacturerPartNumber|TableNameOnly=Fuse$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap121]
+Options=FieldName=IC$.Library Ref|TableNameOnly=IC$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap122]
+Options=FieldName=IC$.Library Path|TableNameOnly=IC$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap123]
+Options=FieldName=IC$.Footprint Ref|TableNameOnly=IC$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap124]
+Options=FieldName=IC$.Footprint Path|TableNameOnly=IC$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap125]
+Options=FieldName=IC$.Description|TableNameOnly=IC$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap126]
+Options=FieldName=IC$.ManufacturerPartNumber|TableNameOnly=IC$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap127]
+Options=FieldName=Inductor$.Library Ref|TableNameOnly=Inductor$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap128]
+Options=FieldName=Inductor$.Library Path|TableNameOnly=Inductor$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap129]
+Options=FieldName=Inductor$.Footprint Ref|TableNameOnly=Inductor$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap130]
+Options=FieldName=Inductor$.Footprint Path|TableNameOnly=Inductor$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap131]
+Options=FieldName=Inductor$.Description|TableNameOnly=Inductor$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap132]
+Options=FieldName=Inductor$.ManufacturerPartNumber|TableNameOnly=Inductor$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap133]
+Options=FieldName=Misc$.Library Ref|TableNameOnly=Misc$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap134]
+Options=FieldName=Misc$.Library Path|TableNameOnly=Misc$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap135]
+Options=FieldName=Misc$.Footprint Ref|TableNameOnly=Misc$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap136]
+Options=FieldName=Misc$.Footprint Path|TableNameOnly=Misc$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap137]
+Options=FieldName=Misc$.Description|TableNameOnly=Misc$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap138]
+Options=FieldName=Misc$.ManufacturerPartNumber|TableNameOnly=Misc$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap139]
+Options=FieldName=Mosfet$.Library Ref|TableNameOnly=Mosfet$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap140]
+Options=FieldName=Mosfet$.Library Path|TableNameOnly=Mosfet$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap141]
+Options=FieldName=Mosfet$.Footprint Ref|TableNameOnly=Mosfet$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap142]
+Options=FieldName=Mosfet$.Footprint Path|TableNameOnly=Mosfet$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap143]
+Options=FieldName=Mosfet$.Description|TableNameOnly=Mosfet$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap144]
+Options=FieldName=Mosfet$.ManufacturerPartNumber|TableNameOnly=Mosfet$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap145]
+Options=FieldName=Relay$.Library Ref|TableNameOnly=Relay$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap146]
+Options=FieldName=Relay$.Library Path|TableNameOnly=Relay$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap147]
+Options=FieldName=Relay$.Footprint Ref|TableNameOnly=Relay$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap148]
+Options=FieldName=Relay$.Footprint Path|TableNameOnly=Relay$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap149]
+Options=FieldName=Relay$.Description|TableNameOnly=Relay$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap150]
+Options=FieldName=Relay$.ManufacturerPartNumber|TableNameOnly=Relay$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap151]
+Options=FieldName=Resistor$.Library Ref|TableNameOnly=Resistor$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap152]
+Options=FieldName=Resistor$.Library Path|TableNameOnly=Resistor$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap153]
+Options=FieldName=Resistor$.Footprint Ref|TableNameOnly=Resistor$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap154]
+Options=FieldName=Resistor$.Footprint Path|TableNameOnly=Resistor$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap155]
+Options=FieldName=Resistor$.Description|TableNameOnly=Resistor$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap156]
+Options=FieldName=Resistor$.ManufacturerPartNumber|TableNameOnly=Resistor$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap157]
+Options=FieldName=Switch$.Library Ref|TableNameOnly=Switch$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap158]
+Options=FieldName=Switch$.Library Path|TableNameOnly=Switch$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap159]
+Options=FieldName=Switch$.Footprint Ref|TableNameOnly=Switch$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap160]
+Options=FieldName=Switch$.Footprint Path|TableNameOnly=Switch$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap161]
+Options=FieldName=Switch$.Description|TableNameOnly=Switch$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap162]
+Options=FieldName=Switch$.ManufacturerPartNumber|TableNameOnly=Switch$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap163]
+Options=FieldName=TestPoint$.Library Ref|TableNameOnly=TestPoint$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap164]
+Options=FieldName=TestPoint$.Library Path|TableNameOnly=TestPoint$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap165]
+Options=FieldName=TestPoint$.Footprint Ref|TableNameOnly=TestPoint$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap166]
+Options=FieldName=TestPoint$.Footprint Path|TableNameOnly=TestPoint$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap167]
+Options=FieldName=TestPoint$.Description|TableNameOnly=TestPoint$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap168]
+Options=FieldName=TestPoint$.ManufacturerPartNumber|TableNameOnly=TestPoint$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap169]
+Options=FieldName=Transformer_Power$.Library Ref|TableNameOnly=Transformer_Power$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap170]
+Options=FieldName=Transformer_Power$.Library Path|TableNameOnly=Transformer_Power$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap171]
+Options=FieldName=Transformer_Power$.Footprint Ref|TableNameOnly=Transformer_Power$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap172]
+Options=FieldName=Transformer_Power$.Footprint Path|TableNameOnly=Transformer_Power$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap173]
+Options=FieldName=Transformer_Power$.Description|TableNameOnly=Transformer_Power$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap174]
+Options=FieldName=Transformer_Power$.ManufacturerPartNumber|TableNameOnly=Transformer_Power$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap175]
+Options=FieldName=Transformer_Signal$.Library Ref|TableNameOnly=Transformer_Signal$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap176]
+Options=FieldName=Transformer_Signal$.Library Path|TableNameOnly=Transformer_Signal$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap177]
+Options=FieldName=Transformer_Signal$.Footprint Ref|TableNameOnly=Transformer_Signal$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap178]
+Options=FieldName=Transformer_Signal$.Footprint Path|TableNameOnly=Transformer_Signal$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap179]
+Options=FieldName=Transformer_Signal$.Description|TableNameOnly=Transformer_Signal$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap180]
+Options=FieldName=Transformer_Signal$.ManufacturerPartNumber|TableNameOnly=Transformer_Signal$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap181]
+Options=FieldName=Transistor$.Library Ref|TableNameOnly=Transistor$|FieldNameOnly=Library Ref|FieldType=1|ParameterName=[Library Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap182]
+Options=FieldName=Transistor$.Library Path|TableNameOnly=Transistor$|FieldNameOnly=Library Path|FieldType=1|ParameterName=[Library Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap183]
+Options=FieldName=Transistor$.Footprint Ref|TableNameOnly=Transistor$|FieldNameOnly=Footprint Ref|FieldType=1|ParameterName=[Footprint Ref]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap184]
+Options=FieldName=Transistor$.Footprint Path|TableNameOnly=Transistor$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap185]
+Options=FieldName=Transistor$.Description|TableNameOnly=Transistor$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap186]
+Options=FieldName=Transistor$.ManufacturerPartNumber|TableNameOnly=Transistor$|FieldNameOnly=ManufacturerPartNumber|FieldType=0|ParameterName=ManufacturerPartNumber|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
